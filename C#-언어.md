@@ -37,10 +37,10 @@ bool flag = true;      // true/false 저장, 초기값은 false이다.
 ### 변수의 이름 규칙
   
 1. 중복된 변수의 이름을 허용하지 않는다.
-```
-int x = 10;
-int x = 20;  (X)
-```
+  ```
+  int x = 10;
+  int x = 20;  (X)
+  ```
 2. 변수의 이름은 대소문자로 구분하여 사용할 수 있다.
 ```
 int y = 10;
@@ -65,3 +65,27 @@ int count Down = 10;  (X)
 int count_Down = 0;  (O)
 ```
 
+### 표기법
+C#의 경우 주로 카멜 표기법과 파스칼 표기법을 사용한다.
+
+1. 카멜 표기법 (Camel Case)
+
+  각 단어의 첫 글자를 대문자로 표기하되 첫 단어의 첫 글자는 소문자로 표기하는 방식이다.
+
+  ex) camelCase, countDown, userName
+
+  주로 변수나 함수의 이름에 적용된다.
+
+2. 파스칼 표기법 (Pascal Case)
+
+  각 단어의 첫 글자를 대문자롤 표기한다.
+
+  ex) CamelCase, TotalCalculator
+
+## 상수 (Constant)
+프로그램이 실행되는 동안 고정된 값으로 한 번 선언하면 더 이상 변경할 수 없는 메모리 공간이다.
+const 키워드를 사용하며 메모리 공간을 생성하는 동시에 초기화가 이루어져야 한다.
+```
+const int data = 10;
+data = 20;  (X)
+```
