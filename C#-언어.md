@@ -89,3 +89,22 @@ const 키워드를 사용하며 메모리 공간을 생성하는 동시에 초�
 const int data = 10;
 data = 20;  (X)
 ```
+
+### 리터럴 상수 (Literal Const)
+메모리 공간을 가지고 있지 않은 상수이다.
+```
+int a = 10;
+float pi = 3.14f;
+string str = "Hello";
+```
+a, pi, str은 변수,
+10, 3.14, "Hello"는 리터럴 상수이다.
+
+### 심볼릭 상수 (Symbolic Const)
+메모리 공간을 가지고 있는 상수이다.
+```
+int a = 10;
+const float pi = 3.14f
+```
+a는 변수, 10과 3.14는 리터럴 상수,
+pi는 심볼릭 상수이다.
