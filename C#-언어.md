@@ -26,21 +26,42 @@
 ### 오버플로우 (Overflow)
 특정한 자료형이 표현할 수 있는 최댓값의 범위를 넘어서 연산을 수행했을 때 일어나는 현상이다.  
 
-참고) byte의 최댓값은 255이다.
+참고) byte의 값의 범위는 0 ~ 255이다.
 ```
 byte overFlow = 255;
-Console.WriteLine("overFlow");
+Console.WriteLine(overFlow);
 
 overFlow++;
-Console.WriteLine("overFlow");
+Console.WriteLine(overFlow);
 
 // 실행 결과  
 255  
 0        
 ```
-255를 2진수로 표현하면 1111 1111이 된다.  
+255를 2진수로 표현하면 1111 1111 이다.  
 예시처럼 이 값에 1을 더할 경우 1 0000 0000 이 되며,  
 1byte는 8개의 비트만 담을 수 있으므로 제일 왼쪽의 비트는 버려져 0000 0000이 된다.
+
+오버플로우는 부호없는 자료형에서도 똑같이 발생할 수 있다.
+
+### 언더플로우 (Underflow)
+특정한 자료형이 표현할 수 있는 최솟값의 범위를 넘어서 연산을 수행했을 때 일어나는 현상이다.
+
+참고) sbyte의 값의 범위는 -128 ~ 127이다.
+```
+sbyte underFlow = -128;
+Console.WriteLine(underFlow);
+
+underFlow--;
+Console.WriteLine(underFlow);
+
+// 실행 결과
+-128
+127
+```
+-128을 2진수로 표현하면 1000 0000 이다.  
+이 값에 -1 / 1111 1111 을 더할 경우 127 / 0111 1111이라는 값이 나온다.
+
 ## 변수 (Variable)
 데이터를 저장할 수 있는 메모리 공간을 생성하는 것이다.
 
