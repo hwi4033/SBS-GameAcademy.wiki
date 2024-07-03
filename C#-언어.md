@@ -374,7 +374,7 @@ break 키워드를 만나게 되면 break가 포함된 switch문을 빠져나온
 
 ## 반복문 (Iteration Statement)
 
-###  for 문 (For Statement)
+###  for 문
 초기식을 연산하여 조건식의 결과에 따라 특정한 횟수만큼 반복하는 반복문이다.  
 for (초기식; 조건식; 증감식)  
 { 반복 실행될 코드 }
@@ -407,3 +407,19 @@ InInInInInOut
 이 출력된다.  
 
 ### while 문 
+주어진 조건을 만족할 때까지 계속해서 명령문을 실행하는 반복문이다.
+
+```
+int count = 5;
+
+while (count > 0)
+{
+    Console.Write(count + " ");
+    count--;
+}
+
+// 실행 결과
+5 4 3 2 1
+```
+while문을 만나면 우선 조건을 검사 후 조건이 맞다면 while문 안에 코드를 실행한다.
+} 를 만날 경우 다시 조건을 검사 후 조건이 맞다면 반복해서 실행하며, 조건이 틀릴 시 while문을 빠져나온다.
