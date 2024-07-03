@@ -6,6 +6,7 @@
 | sbyte | 1 byte | -128 ~ 127 |
 | short | 2 byte | -32,768 ~ 32,767 |
 | int | 4 byte | -2,147,483,648 ~ 2,147,483,647 |
+| long | 8 byte | |
 | float | 4 byte | |
 | double | 8 byte | |
 | decimal | 12 byte | |
@@ -18,6 +19,9 @@
 | 자료형 이름 | 자료형의 크기 | 값을 저장할 수 있는 범위 |
 | :---: | :--- | :--- |
 | byte | 1 byte | 0 ~ 255 |
+| ushort | 2 byte | 0 ~ 65535 |
+| uint | 4 byte | 0 ~ 4,294,967,295 |
+| ulong | 8 byte | 0 ~ 생략 |
 
 자료형은 각각의 자료형마다 크기가 정해져 있으며, 자료형의 크기는 byte 단위로 이루어져 있다.   
 자료형의 경우 자료형에 따라 저장할 수 있는 값의 종류와 범위가 결정되어 있다.  
@@ -69,7 +73,15 @@ Console.WriteLine(underFlow);
 ### 암묵적 형 변환
 서로 다른 자료형끼리 연산이 이루어질 때 형 변환이 가능한 경우 자동으로  
 크기가 작은 자료형이 더 큰 크기의 자료형으로 변환되는 과정이다.  
+```
+int integer = 10;
+float z = 6.5f
 
+Console.WriteLine(integer + z);
+
+// 실행 결과
+16.5
+```
 크기가 작은 자료형의 데이터에 크키가 큰 자료형의 데이터를 대입하게 되면 암묵적으로 데이터 손실이 발생할 수 있다.  
 `float fat = 5.75f;`  
 `int weight = fat;` (X)  
@@ -78,8 +90,17 @@ Console.WriteLine(underFlow);
 
 ### 명시적 형 변환
 연산이 이루어지기 전에 사용자가 직접 자료형을 변환하는 과정이다.
+```
+int health = 10;   // int형 변수
+int armor = 3;     // int형 변수
+// float형 변수에 저장
+float rate = (float)health / armor;    // 하나의 자료형만 명시적 형 변환을 해도 연산 중 암묵적 형 변환이 일어난다.
+Console.WriteLine(rate);
 
-
+// 실행 결과
+3.3333333
+```
+float형 변수 rate에 형 변환없이 health/armor 계산을 수행해 대입할 경우 정수의 결과 값만 가질 수 있다.
 
 ***
 
