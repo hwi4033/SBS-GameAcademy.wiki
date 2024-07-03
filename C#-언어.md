@@ -255,6 +255,9 @@ int data = 10;     // 0000 1010
 4 byte 크기의 실수형 자료형(float)은 소수점 이하 6자리까지만 표기하며,  
 8 byte 크기의 실수형 자료형(double)은 소수점 이하 155자리까지만 정확도를 표기한다.  
 
+## 조건문 (Conditional Statement)
+어떤 조건이 주어질 때 해당 조건에 따라 동작을 수행하도록 실행하는 명령문이다.
+
 ## 반복문 (Iteration Statement)
 
 ###  for 문 (For Statement)
