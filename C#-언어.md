@@ -260,7 +260,115 @@ int data = 10;     // 0000 1010
 
 ### if 문
 어떤 특정한 조건을 비교하여 조건이 맞다면 실행되는 명령문이다.  
-if (조건식) { 실행할 코드 }
+if문에 연결된 모든 조건문의 조건이 맞을 때 가장 위에 있는 조건문만 실행된다.  
+형식은 if (조건식) { 실행할 코드 }  
+```
+int health = 100;
+
+if (health <= 0)
+{
+   Console.WriteLine("Destroy GameObject");
+}
+
+health = 0;
+
+if (health <= 0)
+{
+   Console.WriteLine("Destroy GameObject");
+}
+
+// 실행 결과
+Destroy GameObject
+```
+출력문이 한 번만 실행된다.
+
+### else if 문
+if문과 묶여서 쓰이며 if문의 조건이 틀릴 때 else if문의 조건이 맞다면 실행되는 명령문이다.
+
+```
+char key = 'A';
+
+if (key == 'W')
+{
+   Console.WriteLine("↑");
+}
+else if (key == 'A')
+{
+   Console.WriteLine("←");
+}
+else if (key == 'S')
+{
+   Console.WriteLine("↓");
+}
+else if (key == 'D')
+{
+   Console.WriteLine("→");
+}
+
+// 실행 결과
+←
+```
+else if문은 if문이 존재해야 하며 여러 개를 생성할 수 있다.
+
+### else 문
+if문과 else if문의 조건이 다 틀리면 실행되는 명령문이다.
+```
+int test = 5;
+
+if (test < 5)
+{
+   Console.WriteLine("test < 5");
+}
+else if (test > 5)
+{
+   Console.WriteLine("test > 5");
+}
+else
+{
+   Console.WriteLine("test == 5")
+}
+
+// 실행 결과
+test == 5
+```
+
+### switch 문
+형식은 switch (조건)
+{
+    case 조건1:
+       // 실행할 코드
+       break;
+    case 조건2:
+       // 실행할 코드
+       break;
+    default:
+       // 실행할 코드
+       break;
+}
+```
+int state = 1;
+
+switch(state)
+{
+    case 0 : Console.Write("IDLE");
+       break;
+    case 1 : Console.Write("MOVE"):
+       break;
+    case 2 : Console.Write("ATTACK"):
+       break;
+    case 3 : Console.Write("DIE");
+       break;
+    default : Console.Write("ERROR");
+       break;
+}
+
+// 실행 결과
+MOVE
+```
+switch문의 경우 조건에 해당하는 값에 따라 case 블록으로 이동하여 코드를 실행한다.  
+조건에 해당하는 값이 없을 경우 default 블록으로 이동한다.  
+주의할 점은 case와 default 블록의 마지막에 break 키워드를 작성해야한다.  
+break 키워드를 만나게 되면 break가 포함된 switch문을 빠져나온다.  
 
 ***
 
@@ -296,4 +404,6 @@ for (int i = 0; i < 3; i++)       // i의 값이 3이 되면 반복문을 벗어
 InInInInInOut  
 InInInInInOut  
 InInInInInOut  
-이 출력된다.
+이 출력된다.  
+
+### while 문 
