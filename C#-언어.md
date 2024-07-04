@@ -629,3 +629,32 @@ static void Main(string[] args)
 Calculator
 ```
 
+## static 키워드
+static은 정적이라는 뜻으로 변수나 함수, 클래스에 정적 속성을 부여하는 것이다.  
+static 키워드를 사용할 시 변수나 함수, 클래스를 객체화 시켜서 사용하는 것이 아닌  
+메모리에 올라가 있는 상태를 호출하여 사용한다.
+
+## 매개변수
+함수를 정의할 때 괄호 안에 정의되는 변수이며,  
+전달받은 인수를 함수 내부로 전달하기 위해 사용한다.
+```
+static void Print(int data)
+{
+    data += 10;
+    Console.WriteLine(data);
+}
+
+static void Main(string[] args)
+{
+    int x = 10;
+    
+    Print(x);
+
+    Console.Write(data);
+}
+
+// 실행 결과
+20
+10
+```
+매개변수는 함수 내부에서만 연산이 이루어지며, 함수가 종료되면 메모리에서 사라지는 특징을 가지고 있다.
